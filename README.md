@@ -16,8 +16,7 @@ Uma ISA deve ser definida respeitando os seguintes requisitos:
 - Deverá ter instruções aritméticas, lógicas, desvio, salto e memória
 - Deve ser uma arquitetura load/store, que opera somente sobre registradores
 - O tamanho da palavra, tamanho do registrador e valores que serão operados pela ULA, também serão de 18 bits (tamanho de um INT -> 18 bits)
-- Utilize duas memórias separadas, uma para instruções e outra para dados. Permitindo, assim, que uma instrução de store (escrita na memória) seja lida e executada em um único ciclo
-- A memória não precisa ser indexada/endereçada por byte (byte a byte), ou no caso um byte e meio. Portanto, podem fazer uma memória de instruções onde cada posição tem 18 bits, e uma memória de dados onde cada posição também tem 18 bits
+- A memória não precisa ser indexada/endereçada por byte (byte a byte). Portanto, podem fazer uma memória de instruções onde cada posição tem 18 bits, e uma memória de dados onde cada posição também tem 18 bits
 
 Instruções diferenciadas, como FMA ou vetoriais, podem ser utilizadas e se corretamente implementadas (na segunda parte do trabalho, "implementação da ISA"), receberá um ponto extra.
 
@@ -35,7 +34,7 @@ O conjunto de instruções deverá suportar a implementação das estruturas bá
 
 A ISA deve ser implementada no simulador [logisim-evolution](https://github.com/logisim-evolution/logisim-evolution).
 
-A microarquitetura desenvolvida pode ser monociclo (todas as instruções operam em um ciclo apenas). 
+A microarquitetura desenvolvida deverá ser monociclo (todas as instruções operam em um ciclo apenas). Utilize duas memórias separadas, uma para instruções e outra para dados; assim, uma instrução de store (escrita na memória) pode ser lida (fetch da memória de instruções) e executada (store na memória de dados) em um único ciclo.
 
 
 ### O que deve ser entregue

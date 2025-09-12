@@ -6,6 +6,8 @@ O trabalho será dividido em três partes:
 2. Implementação da ISA (organização, ou microarquitetura) [70% da nota]
 3. Tradução de um código em assembly na ISA definida [5% da nota]
 
+A seguinte playlist contém vídeos mostrando como implementar uma ISA de 8 bits: [playlist](https://www.youtube.com/playlist?list=PLNH5D_GBXFJPC-yn9d7IT3YeyCh0RQXIe).
+
 ## ISA
 
 Uma ISA deve ser definida respeitando os seguintes requisitos:
@@ -25,7 +27,7 @@ O conjunto de instruções deverá suportar a implementação das estruturas bá
 ### O que deve ser entregue
 
 - Um *green card* contendo as instruções e a descrição do que cada uma delas faz, especialmente os saltos e desvios
-- Um descritivo detalhando as informações importantes para a implementação da ISA. Por exemplo, quais os formatos de instrução, como construir e estender os bits de um valor imediato.
+- Um descritivo detalhando as informações importantes para a implementação da ISA. Por exemplo, quais os formatos de instrução, como construir e estender os bits de um valor imediato. Nenhuma informação necessária, para que um terceiro consiga implementar a ISA, deve faltar.
 - Uma lista dos registradores e o modelo de programação (convenção), informando qual o nome do registrador, sua função e se deve ser salvo ou temporário
 - Instruções e exemplos de como implementar as estruturas básicas da programação (condicional e repetição) e funções simples como também recursivas
 
